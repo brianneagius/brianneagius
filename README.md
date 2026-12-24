@@ -63,6 +63,26 @@ Technical focus:
 - Database design
 - Workflow automation
 - Systems troubleshooting
+### [Catering Dashboard](https://github.com/brianneagius/catering-dashboard)
+
+**Business Systems | Software Quality Assurance | Workflow Automation**
+
+A catering management application supporting customer
+inquiries, quotes, deposits, booking verification,
+and operational task management.
+
+**Technical Contributions:**
+
+- Business requirements and workflow analysis
+- Functional and automated software testing
+- Business logic and data validation
+- Defect investigation and corrective actions
+- Stripe sandbox payment testing
+- Node.js test execution
+- QA documentation and evidence management
+- Reproduced 44 of 44 passing automated checks locally
+
+[View Project](https://github.com/brianneagius/catering-dashboard)
 
 ### [Trading Bot 2.7](https://github.com/brianneagius/trading-bot-2-7)
 
